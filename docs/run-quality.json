@@ -1,0 +1,588 @@
+{
+  "cpus": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 108,
+    "avg_raw_per_success": 36.0,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 97,
+      "last_page": "3",
+      "elapsed": 41.4
+    }
+  },
+  "cases": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 148,
+    "avg_raw_per_success": 49.3,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 137,
+      "last_page": "3",
+      "elapsed": 84.8
+    }
+  },
+  "cooling": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 143,
+    "avg_raw_per_success": 47.7,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 126,
+      "last_page": "3",
+      "elapsed": 80.0
+    }
+  },
+  "gpus": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 152,
+    "avg_raw_per_success": 50.7,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 118,
+      "last_page": "3",
+      "elapsed": 87.7
+    }
+  },
+  "ram": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 146,
+    "avg_raw_per_success": 48.7,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 117,
+      "last_page": "3",
+      "elapsed": 84.4
+    }
+  },
+  "motherboards": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 127,
+    "avg_raw_per_success": 42.3,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 109,
+      "last_page": "3",
+      "elapsed": 71.0
+    }
+  },
+  "sound-cards": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 136,
+    "avg_raw_per_success": 45.3,
+    "failure_events": 2,
+    "recovered": 2,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 124,
+      "last_page": "3",
+      "elapsed": 185.4
+    }
+  },
+  "cables": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 189,
+    "avg_raw_per_success": 63.0,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 153,
+      "last_page": "3",
+      "elapsed": 94.2
+    }
+  },
+  "desktops": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 192,
+    "avg_raw_per_success": 64.0,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 140,
+      "last_page": "3",
+      "elapsed": 89.5
+    }
+  },
+  "storage": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 144,
+    "avg_raw_per_success": 48.0,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 124,
+      "last_page": "3",
+      "elapsed": 109.3
+    }
+  },
+  "keyboards-mice": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 163,
+    "avg_raw_per_success": 54.3,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 129,
+      "last_page": "3",
+      "elapsed": 52.5
+    }
+  },
+  "laptop-accessories": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 175,
+    "avg_raw_per_success": 58.3,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 145,
+      "last_page": "3",
+      "elapsed": 124.1
+    }
+  },
+  "laptops": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 179,
+    "avg_raw_per_success": 59.7,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 148,
+      "last_page": "3",
+      "elapsed": 129.6
+    }
+  },
+  "monitors": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 134,
+    "avg_raw_per_success": 44.7,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 109,
+      "last_page": "3",
+      "elapsed": 110.1
+    }
+  },
+  "printers": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 137,
+    "avg_raw_per_success": 45.7,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 110,
+      "last_page": "3",
+      "elapsed": 114.3
+    }
+  },
+  "software": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 158,
+    "avg_raw_per_success": 52.7,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 155,
+      "last_page": "3",
+      "elapsed": 62.5
+    }
+  },
+  "tablets": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 168,
+    "avg_raw_per_success": 56.0,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 140,
+      "last_page": "3",
+      "elapsed": 123.9
+    }
+  },
+  "video-games": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 24,
+    "avg_raw_per_success": 8.0,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 8,
+      "last_page": "3",
+      "elapsed": 54.6
+    }
+  },
+  "vr": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 155,
+    "avg_raw_per_success": 51.7,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 133,
+      "last_page": "3",
+      "elapsed": 90.9
+    }
+  },
+  "enterprise-networking": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 155,
+    "avg_raw_per_success": 51.7,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 101,
+      "last_page": "3",
+      "elapsed": 69.5
+    }
+  },
+  "home-networking": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 127,
+    "avg_raw_per_success": 42.3,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 92,
+      "last_page": "3",
+      "elapsed": 86.8
+    }
+  },
+  "3d-printers": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 185,
+    "avg_raw_per_success": 61.7,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 170,
+      "last_page": "3",
+      "elapsed": 91.6
+    }
+  },
+  "cameras": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 24,
+    "avg_raw_per_success": 8.0,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 8,
+      "last_page": "3",
+      "elapsed": 62.2
+    }
+  },
+  "smart-home": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 162,
+    "avg_raw_per_success": 54.0,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 131,
+      "last_page": "3",
+      "elapsed": 139.4
+    }
+  },
+  "tv-audio": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 24,
+    "avg_raw_per_success": 8.0,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 8,
+      "last_page": "3",
+      "elapsed": 51.2
+    }
+  },
+  "vehicle-electronics": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 139,
+    "avg_raw_per_success": 46.3,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 129,
+      "last_page": "3",
+      "elapsed": 108.2
+    }
+  },
+  "refurbished": {
+    "pages_attempted": 3,
+    "pages_success": 2,
+    "success_rate": 66.7,
+    "raw_items": 73,
+    "avg_raw_per_success": 36.5,
+    "failure_events": 2,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 2,
+      "new": 72,
+      "last_page": "3",
+      "elapsed": 167.4
+    }
+  },
+  "phone-parts": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 180,
+    "avg_raw_per_success": 60.0,
+    "failure_events": 2,
+    "recovered": 2,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 174,
+      "last_page": "3",
+      "elapsed": 119.0
+    }
+  },
+  "phone-accessories": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 195,
+    "avg_raw_per_success": 65.0,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 158,
+      "last_page": "3",
+      "elapsed": 113.1
+    }
+  },
+  "smartphones": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 94,
+    "avg_raw_per_success": 31.3,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 69,
+      "last_page": "3",
+      "elapsed": 121.2
+    }
+  },
+  "portable-audio": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 160,
+    "avg_raw_per_success": 53.3,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 124,
+      "last_page": "3",
+      "elapsed": 71.0
+    }
+  },
+  "smartwatches": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 166,
+    "avg_raw_per_success": 55.3,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 137,
+      "last_page": "3",
+      "elapsed": 76.5
+    }
+  },
+  "unlocked-phones": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 94,
+    "avg_raw_per_success": 31.3,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 35,
+      "last_page": "3",
+      "elapsed": 64.4
+    }
+  },
+  "components": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 146,
+    "avg_raw_per_success": 48.7,
+    "failure_events": 1,
+    "recovered": 1,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 71,
+      "last_page": "3",
+      "elapsed": 95.6
+    }
+  },
+  "computers-all": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 24,
+    "avg_raw_per_success": 8.0,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 4,
+      "last_page": "3",
+      "elapsed": 75.0
+    }
+  },
+  "phones-all": {
+    "pages_attempted": 3,
+    "pages_success": 3,
+    "success_rate": 100.0,
+    "raw_items": 24,
+    "avg_raw_per_success": 8.0,
+    "failure_events": 0,
+    "recovered": 0,
+    "done": {
+      "pages": 3,
+      "with_items": 3,
+      "new": 0,
+      "last_page": "3",
+      "elapsed": 43.1
+    }
+  },
+  "electronics-all": {
+    "pages_attempted": 2,
+    "pages_success": 1,
+    "success_rate": 50.0,
+    "raw_items": 55,
+    "avg_raw_per_success": 55.0,
+    "failure_events": 2,
+    "recovered": 1,
+    "done": null
+  }
+}

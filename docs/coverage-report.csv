@@ -1,0 +1,38 @@
+slug,name,group,extracted,pages_seen,items_per_page,ebay_total,coverage_percent,pages_needed_for_100pct,hours_needed_at_8s_page,count_status
+components,Computer Components & Parts,components,71,3,23.7,6989905,0.001,294933,655.4,ok
+phone-accessories,Cell Phone Accessories,phones,158,3,52.7,2689963,0.0059,51043,113.4,ok
+motherboards,Motherboards,components,109,3,36.3,1712554,0.0064,47178,104.8,ok
+printers,"Printers, Scanners & Supplies",computers,110,3,36.7,1662244,0.0066,45293,100.7,ok
+laptop-accessories,Laptop & Desktop Accessories,computers,145,3,48.3,1516305,0.0096,31393,69.8,ok
+electronics-all,Electronics (all),top,138,3,46.0,1496641,0.0092,32536,72.3,ok
+ram,Memory (RAM),components,117,3,39.0,1432869,0.0082,36740,81.6,ok
+enterprise-networking,"Enterprise Networking, Servers",networking,101,3,33.7,1030525,0.0098,30579,68.0,ok
+portable-audio,Portable Audio & Headphones,phones,124,3,41.3,876673,0.0141,21227,47.2,ok
+cables,Computer Cables & Connectors,computers,153,3,51.0,874801,0.0175,17153,38.1,ok
+storage,"Drives, Storage & Blank Media",computers,124,3,41.3,712834,0.0174,17260,38.4,ok
+phone-parts,Cell Phone & Smartphone Parts,phones,174,3,58.0,473564,0.0367,8165,18.1,ok
+cooling,"Fans, Heat Sinks & Cooling",components,126,3,42.0,445819,0.0283,10615,23.6,ok
+smartphones,Cell Phones & Smartphones,phones,69,3,23.0,409309,0.0169,17796,39.5,ok
+smart-home,Surveillance & Smart Home Electronics,other-tech,131,3,43.7,400702,0.0327,9169,20.4,ok
+keyboards-mice,"Keyboards, Mice & Pointers",computers,129,3,43.0,392108,0.0329,9119,20.3,ok
+laptops,Laptops & Netbooks,computers,148,3,49.3,310913,0.0476,6307,14.0,ok
+home-networking,Home Networking & Connectivity,networking,92,3,30.7,309260,0.0297,10074,22.4,ok
+desktops,Desktops & All-In-Ones,computers,140,3,46.7,237101,0.059,5077,11.3,ok
+monitors,"Monitors, Projectors & Accessories",computers,109,3,36.3,228160,0.0478,6285,14.0,ok
+unlocked-phones,Unlocked Cell Phones & Smartphones,phones,35,3,11.7,220097,0.0159,18812,41.8,ok
+software,Software,computers,155,3,51.7,154195,0.1005,2982,6.6,ok
+cpus,CPUs / Processors,components,97,3,32.3,151344,0.0641,4686,10.4,ok
+3d-printers,3D Printers & Supplies,other-tech,170,3,56.7,128865,0.1319,2273,5.1,ok
+gpus,Graphics / Video Cards,components,118,3,39.3,109421,0.1078,2784,6.2,ok
+tablets,Tablets & eBook Readers,computers,140,3,46.7,95361,0.1468,2042,4.5,ok
+smartwatches,Smart Watches,phones,137,3,45.7,87255,0.157,1909,4.2,ok
+cases,Computer Cases & Accessories,components,137,3,45.7,66544,0.2059,1456,3.2,ok
+vr,Virtual Reality,entertainment,133,3,44.3,58881,0.2259,1329,3.0,ok
+sound-cards,Sound Cards (Internal),components,124,3,41.3,7990,1.5519,193,0.4,ok
+computers-all,"Computers, Tablets & Network Hardware",computers,4,1,4.0,,,,,not exposed / blocked
+phones-all,"Cell Phones, Smart Watches & Accessories",phones,0,0,0,,,,,not exposed / blocked
+video-games,Video Games & Consoles,entertainment,8,1,8.0,,,,,not exposed / blocked
+cameras,Cameras & Photo,other-tech,8,1,8.0,,,,,not exposed / blocked
+tv-audio,"TV, Video & Home Audio",other-tech,8,1,8.0,,,,,not exposed / blocked
+vehicle-electronics,Vehicle Electronics & GPS,other-tech,129,3,43.0,,,,,not exposed / blocked
+refurbished,eBay Refurbished,other-tech,72,2,36.0,,,,,not exposed / blocked

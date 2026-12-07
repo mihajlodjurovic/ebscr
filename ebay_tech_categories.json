@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "description": "eBay technology categories verified from the live eBay category navigation.",
+  "categories": [
+    {
+      "slug": "electronics-all",
+      "name": "Electronics (all)",
+      "group": "top",
+      "url": "https://www.ebay.com/b/Electronics/bn_7000259124"
+    },
+    {
+      "slug": "computers-all",
+      "name": "Computers, Tablets & Network Hardware",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Computers-Tablets-Network-Hardware/58058/bn_1865247"
+    },
+    {
+      "slug": "laptops",
+      "name": "Laptops & Netbooks",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Laptops-Netbooks/175672/bn_1648276"
+    },
+    {
+      "slug": "desktops",
+      "name": "Desktops & All-In-Ones",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Desktops-All-In-One-Computers/171957/bn_1643067"
+    },
+    {
+      "slug": "tablets",
+      "name": "Tablets & eBook Readers",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Tablets-eReaders/171485/bn_320042"
+    },
+    {
+      "slug": "components",
+      "name": "Computer Components & Parts",
+      "group": "components",
+      "url": "https://www.ebay.com/b/Computer-Components-Parts/175673/bn_1643095"
+    },
+    {
+      "slug": "gpus",
+      "name": "Graphics / Video Cards",
+      "group": "components",
+      "url": "https://www.ebay.com/b/Computer-Graphics-Cards/27386/bn_661796"
+    },
+    {
+      "slug": "cpus",
+      "name": "CPUs / Processors",
+      "group": "components",
+      "url": "https://www.ebay.com/b/Computer-Processors-CPUs/164/bn_661751"
+    },
+    {
+      "slug": "ram",
+      "name": "Memory (RAM)",
+      "group": "components",
+      "url": "https://www.ebay.com/b/Computer-Memory-RAM/170083/bn_661930"
+    },
+    {
+      "slug": "motherboards",
+      "name": "Motherboards",
+      "group": "components",
+      "url": "https://www.ebay.com/b/Computer-Motherboards/1244/bn_661753"
+    },
+    {
+      "slug": "cases",
+      "name": "Computer Cases & Accessories",
+      "group": "components",
+      "url": "https://www.ebay.com/b/Computer-Cases-Accessories/175674/bn_661937"
+    },
+    {
+      "slug": "cooling",
+      "name": "Fans, Heat Sinks & Cooling",
+      "group": "components",
+      "url": "https://www.ebay.com/b/Computer-Fans-Heat-Sinks-Cooling-Equipment/42000/bn_661805"
+    },
+    {
+      "slug": "sound-cards",
+      "name": "Sound Cards (Internal)",
+      "group": "components",
+      "url": "https://www.ebay.com/b/Internal-Sound-Cards/44980/bn_661811"
+    },
+    {
+      "slug": "monitors",
+      "name": "Monitors, Projectors & Accessories",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Computer-Monitors-Projectors-Accessories/162497/bn_1636723"
+    },
+    {
+      "slug": "storage",
+      "name": "Drives, Storage & Blank Media",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Computer-Drives-Storage-Blank-Media/165/bn_738891"
+    },
+    {
+      "slug": "keyboards-mice",
+      "name": "Keyboards, Mice & Pointers",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Computer-Keyboards-Mice-Pointers/3676/bn_1642724"
+    },
+    {
+      "slug": "printers",
+      "name": "Printers, Scanners & Supplies",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Computer-Printers-Scanners-Supplies/171961/bn_317600"
+    },
+    {
+      "slug": "cables",
+      "name": "Computer Cables & Connectors",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Computer-Cables-Connectors/182094/bn_1642147"
+    },
+    {
+      "slug": "home-networking",
+      "name": "Home Networking & Connectivity",
+      "group": "networking",
+      "url": "https://www.ebay.com/b/Home-Network-Connectivity-Equipment/11176/bn_1650183"
+    },
+    {
+      "slug": "enterprise-networking",
+      "name": "Enterprise Networking, Servers",
+      "group": "networking",
+      "url": "https://www.ebay.com/b/Enterprise-Networking-Servers/175698/bn_1309143"
+    },
+    {
+      "slug": "laptop-accessories",
+      "name": "Laptop & Desktop Accessories",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Laptop-Desktop-Accessories/31530/bn_661802"
+    },
+    {
+      "slug": "software",
+      "name": "Software",
+      "group": "computers",
+      "url": "https://www.ebay.com/b/Computer-Software/18793/bn_745175"
+    },
+    {
+      "slug": "phones-all",
+      "name": "Cell Phones, Smart Watches & Accessories",
+      "group": "phones",
+      "url": "https://www.ebay.com/b/Cell-Phones-Smart-Watches-Accessories/15032/bn_1865441"
+    },
+    {
+      "slug": "smartphones",
+      "name": "Cell Phones & Smartphones",
+      "group": "phones",
+      "url": "https://www.ebay.com/b/Cell-Phones-Smartphones/9355/bn_320094"
+    },
+    {
+      "slug": "unlocked-phones",
+      "name": "Unlocked Cell Phones & Smartphones",
+      "group": "phones",
+      "url": "https://www.ebay.com/b/Unlocked-Cell-Phones-Smartphones/9355/bn_591735"
+    },
+    {
+      "slug": "smartwatches",
+      "name": "Smart Watches",
+      "group": "phones",
+      "url": "https://www.ebay.com/b/Smart-Watches/178893/bn_152365"
+    },
+    {
+      "slug": "phone-accessories",
+      "name": "Cell Phone Accessories",
+      "group": "phones",
+      "url": "https://www.ebay.com/b/Cell-Phone-Accessories/9394/bn_320095"
+    },
+    {
+      "slug": "phone-parts",
+      "name": "Cell Phone & Smartphone Parts",
+      "group": "phones",
+      "url": "https://www.ebay.com/b/Cell-Phone-Smartphone-Parts/43304/bn_151926"
+    },
+    {
+      "slug": "portable-audio",
+      "name": "Portable Audio & Headphones",
+      "group": "phones",
+      "url": "https://www.ebay.com/b/Portable-Audio-Headphones/15052/bn_1642614"
+    },
+    {
+      "slug": "video-games",
+      "name": "Video Games & Consoles",
+      "group": "entertainment",
+      "url": "https://www.ebay.com/b/Video-Games-Consoles/1249/bn_1850232"
+    },
+    {
+      "slug": "vr",
+      "name": "Virtual Reality",
+      "group": "entertainment",
+      "url": "https://www.ebay.com/b/Virtual-Reality-Headsets-Parts-Accessories/183067/bn_55163233"
+    },
+    {
+      "slug": "cameras",
+      "name": "Cameras & Photo",
+      "group": "other-tech",
+      "url": "https://www.ebay.com/b/Cameras-Photo/625/bn_1865546"
+    },
+    {
+      "slug": "tv-audio",
+      "name": "TV, Video & Home Audio",
+      "group": "other-tech",
+      "url": "https://www.ebay.com/b/TV-Video-Home-Audio-Electronics/32852/bn_1648392"
+    },
+    {
+      "slug": "smart-home",
+      "name": "Surveillance & Smart Home Electronics",
+      "group": "other-tech",
+      "url": "https://www.ebay.com/b/Surveillance-Smart-Home-Electronics/185067/bn_115028425"
+    },
+    {
+      "slug": "vehicle-electronics",
+      "name": "Vehicle Electronics & GPS",
+      "group": "other-tech",
+      "url": "https://www.ebay.com/b/Vehicle-Electronics-GPS/3270/bn_887004"
+    },
+    {
+      "slug": "3d-printers",
+      "name": "3D Printers & Supplies",
+      "group": "other-tech",
+      "url": "https://www.ebay.com/b/3D-Printers-Supplies/183062/bn_55163226"
+    },
+    {
+      "slug": "refurbished",
+      "name": "eBay Refurbished",
+      "group": "other-tech",
+      "url": "https://www.ebay.com/b/eBay-Refurbished/bn_7040708936"
+    }
+  ]
+}
